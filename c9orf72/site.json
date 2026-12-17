@@ -1,5 +1,5 @@
 {
-"stats":{"screened":10179,"read":5617,"studies":903,"fulltext":533,"findings":1170,"penetrance":132,"modifiers":869,"frequencies":2005,"early_findings":793,"updated":"2026-12-15","pending":0},
+"stats":{"screened":10181,"read":5619,"studies":903,"fulltext":533,"findings":1170,"penetrance":132,"modifiers":869,"frequencies":2005,"early_findings":793,"updated":"2026-12-17","pending":0},
 "curves":[
 {"id":"malades","label":"porteurs repérés à partir de malades (patients et leurs familles)","points":[[35,0.0,"22406228"],[45,10.0,"22406228"],[50,19.4,"26022924"],[57,50.6,"26022924"],[72,96.1,"26022924"]]},
 {"id":"population","label":"porteurs trouvés en population générale (UK Biobank)","points":[[35,0.0,"22406228"],[65,7.7,"40682810"],[70,19.0,"40682810"],[75,39.0,"40682810"],[80,66.0,"40682810"]]}
